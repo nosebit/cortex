@@ -1,0 +1,6 @@
+version: '3'
+
+tasks:
+  run:
+    cmd: cargo run
+    desc: "Run the main task"
